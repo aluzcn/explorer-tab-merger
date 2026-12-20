@@ -23,11 +23,11 @@
 
 外部打开的四个文件夹，全部落进同一个窗口的标签：
 
-![标签栏](docs/images/02-tabbar.png)
+<p align="center"><img src="docs/images/02-tabbar.png" width="720" alt="标签栏"></p>
 
 预览窗格直接看文本、图片和 Markdown，不按空格、不弹窗：
 
-![预览窗格](docs/images/01-tabs.png)
+<p align="center"><img src="docs/images/01-tabs.png" width="720" alt="预览窗格"></p>
 
 ## 这是什么
 
