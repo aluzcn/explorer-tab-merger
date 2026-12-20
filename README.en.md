@@ -23,7 +23,7 @@ Folders opened from outside no longer spawn new windows — they land as a new t
 
 Four folders, each opened from outside, all merged into one window:
 
-![tab bar](docs/images/02-tabbar.png)
+![tab bar](docs/images/02-tabbar-en.png)
 
 Text, images and Markdown previewed in the preview pane — no Space key, no popups:
 
