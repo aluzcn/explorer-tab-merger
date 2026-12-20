@@ -1,0 +1,16 @@
+# 构建产物
+bin/
+obj/
+
+# 运行时生成的文件（含本机真实路径，不要提交）
+merger.log
+session.txt
+*.log
+*.png.orig
+
+# 编辑器 / 系统
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
