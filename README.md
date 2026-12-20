@@ -13,6 +13,8 @@
 [![License](https://img.shields.io/badge/license-MIT-2F6FEB)](LICENSE)
 [![Release](https://img.shields.io/badge/release-v0.2.0-2F6FEB)](../../releases/latest)
 
+**中文** · [English](README.en.md)
+
 </div>
 
 ---
