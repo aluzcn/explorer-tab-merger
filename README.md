@@ -11,10 +11,21 @@
 [![Platform](https://img.shields.io/badge/Windows-11-0078D4)](https://www.microsoft.com/windows)
 [![Runtime](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/license-MIT-2F6FEB)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v0.2.0-2F6FEB)](../../releases/latest)
 
 </div>
 
 ---
+
+## 效果
+
+外部打开的四个文件夹，全部落进同一个窗口的标签：
+
+![标签栏](docs/images/02-tabbar.png)
+
+预览窗格直接看文本、图片和 Markdown，不按空格、不弹窗：
+
+![预览窗格](docs/images/01-tabs.png)
 
 ## 这是什么
 
@@ -39,7 +50,9 @@ TabMerger 是一个常驻托盘的小工具（单个 exe，无安装包、不注
 
 ## 快速开始
 
-不需要安装 .NET SDK，用 Windows 自带的 `csc.exe` 编译即可。
+**懒得编译**：直接到 [Releases](../../releases/latest) 下载 `TabMerger-v0.2.0.zip`，解压双击 `TabMerger.exe` 就能用。
+
+**想自己编译**：不需要安装 .NET SDK，用 Windows 自带的 `csc.exe` 即可。
 
 ```powershell
 git clone https://github.com/aluzcn/explorer-tab-merger.git
